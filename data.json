@@ -13104,7 +13104,49 @@
     "onderwerp": "8fba5cb0067b",
     "proj": "c5ac373f"
    }
+  ],
+  "2026-12-01": [
+   {
+    "id": "<f9972908-ab26-4401-83ea-55108c36c0ae@prospex.nl>",
+    "tijd": "08:58",
+    "klant": "Nowy Styl",
+    "profiel": "Nowy Styl",
+    "nummer": "2866",
+    "status": "telt",
+    "onderwerp": "3dfcda96ffff",
+    "proj": "170c2dc3"
+   },
+   {
+    "id": "<e515d1f9-fa01-4553-8469-0094d6ca0d75@prospex.nl>",
+    "tijd": "09:35",
+    "klant": "Riff",
+    "profiel": "Gigi Rouwendal",
+    "nummer": "813",
+    "status": "telt",
+    "onderwerp": "73ca906eef4d",
+    "proj": "ca725c60"
+   },
+   {
+    "id": "<6b57731e-c72f-414d-9898-fc052a36f2c3@prospex.nl>",
+    "tijd": "10:19",
+    "klant": "RBBLS",
+    "profiel": "Sjoerd Verbeek",
+    "nummer": "365",
+    "status": "telt",
+    "onderwerp": "18b5c692bde5",
+    "proj": "6b54c09e"
+   },
+   {
+    "id": "<907876f2-c13a-46b5-9266-94b48a057565@prospex.nl>",
+    "tijd": "10:19",
+    "klant": "Riff",
+    "profiel": "Tobias Walraven",
+    "nummer": "1722",
+    "status": "telt",
+    "onderwerp": "e992668ee0ed",
+    "proj": "c9a9c043"
+   }
   ]
  },
- "laatsteRun": "2026-11-30T20:12"
+ "laatsteRun": "2026-12-01T12:32"
 }
