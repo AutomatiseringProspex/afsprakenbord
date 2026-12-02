@@ -13103,6 +13103,16 @@
     "status": "telt",
     "onderwerp": "8fba5cb0067b",
     "proj": "c5ac373f"
+   },
+   {
+    "id": "<1421516d-3bc8-484a-9c70-56764a5ef737@prospex.nl>",
+    "tijd": "17:06",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1506",
+    "status": "telt",
+    "onderwerp": "0383ddfa1917",
+    "proj": "c5ac373f"
    }
   ],
   "2026-12-01": [
@@ -13145,8 +13155,48 @@
     "status": "telt",
     "onderwerp": "e992668ee0ed",
     "proj": "c9a9c043"
+   },
+   {
+    "id": "<d78d868f-eb0a-4957-bdb2-b96c53e7a986@prospex.nl>",
+    "tijd": "10:42",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1507",
+    "status": "telt",
+    "onderwerp": "1a858866d330",
+    "proj": "c5ac373f"
+   },
+   {
+    "id": "<bec59367-962b-41b7-824f-29f97c2ca3b9@prospex.nl>",
+    "tijd": "12:33",
+    "klant": "Touch",
+    "profiel": "Rick van Hoorn",
+    "nummer": "2493",
+    "status": "telt",
+    "onderwerp": "adefeb910999",
+    "proj": "b2053b52"
+   },
+   {
+    "id": "<ce6d943d-aeed-4ff7-96a9-992d1dc6aed0@prospex.nl>",
+    "tijd": "14:43",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1508",
+    "status": "telt",
+    "onderwerp": "a0e8f0f09ad1",
+    "proj": "c5ac373f"
+   },
+   {
+    "id": "<30200517-4751-4e3e-8954-ca3ed98abb3f@prospex.nl>",
+    "tijd": "15:01",
+    "klant": "Lyreco",
+    "profiel": "Arjan Maessen",
+    "nummer": "1058",
+    "status": "telt",
+    "onderwerp": "fc754b2b3823",
+    "proj": "76f3bb3f"
    }
   ]
  },
- "laatsteRun": "2026-12-01T12:32"
+ "laatsteRun": "2026-12-02T10:22"
 }
