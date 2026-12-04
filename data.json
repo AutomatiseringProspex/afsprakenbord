@@ -13450,7 +13450,49 @@
     "onderwerp": "da904e7f9d0f",
     "proj": "168ee64b"
    }
+  ],
+  "2026-12-04": [
+   {
+    "id": "<16e6ec18-d994-417a-9578-d1bdbc0181cc@prospex.nl>",
+    "tijd": "08:40",
+    "klant": "Thorlux",
+    "profiel": "Bram Dieltjens",
+    "nummer": "2061",
+    "status": "telt",
+    "onderwerp": "7e8623effb7b",
+    "proj": "939141de"
+   },
+   {
+    "id": "<4097b42b-5c60-4ae5-acf4-9cf26d577fb9@prospex.nl>",
+    "tijd": "09:33",
+    "klant": "Lyreco",
+    "profiel": "Hamza Bouharrou",
+    "nummer": "812",
+    "status": "telt",
+    "onderwerp": "c56e0b9fd380",
+    "proj": "2a99646d"
+   },
+   {
+    "id": "<6c3b485c-dc2d-45e3-b921-da054567b912@prospex.nl>",
+    "tijd": "09:57",
+    "klant": "Rietveld",
+    "profiel": "Ivo Vlot",
+    "nummer": "25",
+    "status": "telt",
+    "onderwerp": "82dad9e527b0",
+    "proj": "8f3e1671"
+   },
+   {
+    "id": "<767f349c-0448-4861-9ede-0a9391a90b57@prospex.nl>",
+    "tijd": "13:33",
+    "klant": "Axians",
+    "profiel": "Martin van Zanten",
+    "nummer": "21",
+    "status": "telt",
+    "onderwerp": "8f144c508649",
+    "proj": "6dc19264"
+   }
   ]
  },
- "laatsteRun": "2026-12-04T08:26"
+ "laatsteRun": "2026-12-04T17:17"
 }
