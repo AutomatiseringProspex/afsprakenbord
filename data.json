@@ -13219,6 +13219,26 @@
     "proj": "adb8c5cf"
    },
    {
+    "id": "<1894f8b3-b19c-4fa3-a803-73a3e18aba1f@prospex.nl>",
+    "tijd": "11:14",
+    "klant": "Hovingh",
+    "profiel": "Wilfred",
+    "nummer": "146",
+    "status": "telt",
+    "onderwerp": "3eab532a0033",
+    "proj": "14afc805"
+   },
+   {
+    "id": "<85730b1b-a973-4583-9ac5-55313701381c@prospex.nl>",
+    "tijd": "12:00",
+    "klant": "Hovingh",
+    "profiel": "Wilfred de Roos",
+    "nummer": "660",
+    "status": "telt",
+    "onderwerp": "134e0252997a",
+    "proj": "c06897b2"
+   },
+   {
     "id": "<bb3c454b-dacb-4d54-bdc8-7f065eb62b91@prospex.nl>",
     "tijd": "12:08",
     "klant": "Prospex",
@@ -13328,7 +13348,109 @@
     "onderwerp": "c52f17d909c1",
     "proj": "c5ac373f"
    }
+  ],
+  "2026-12-03": [
+   {
+    "id": "<c231921f-96a9-4709-a56e-2acaca9d4678@prospex.nl>",
+    "tijd": "09:56",
+    "klant": "Lyreco",
+    "profiel": "Agenda Lyreco",
+    "nummer": "690",
+    "status": "telt",
+    "onderwerp": "fa80212e931d",
+    "proj": "33fc9c77"
+   },
+   {
+    "id": "<0e253183-839c-4f2d-af42-9fc8768e1902@prospex.nl>",
+    "tijd": "10:11",
+    "klant": "Nowy Styl",
+    "profiel": "Nowy Styl",
+    "nummer": "2213",
+    "status": "telt",
+    "onderwerp": "aa05f4431782",
+    "proj": "5ed79858"
+   },
+   {
+    "id": "<8324d21f-2c63-4db2-b514-29ee85f49d60@prospex.nl>",
+    "tijd": "10:16",
+    "klant": "Lyreco",
+    "profiel": "Agenda Lyreco",
+    "nummer": "708",
+    "status": "telt",
+    "onderwerp": "b7aec8d2b2bc",
+    "proj": "33fc9c77"
+   },
+   {
+    "id": "<72f3ced2-299e-4a50-a680-4608a99296a0@prospex.nl>",
+    "tijd": "10:48",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1516",
+    "status": "telt",
+    "onderwerp": "03f382367f96",
+    "proj": "c5ac373f"
+   },
+   {
+    "id": "<cf8ac099-f8c2-465d-af84-45474f3e35c2@prospex.nl>",
+    "tijd": "10:52",
+    "klant": "Mfactor",
+    "profiel": "Jeff Kooijman",
+    "nummer": "1488",
+    "status": "telt",
+    "onderwerp": "96e3f6184dca",
+    "proj": "c7517604"
+   },
+   {
+    "id": "<4e993a61-4087-4074-a999-05525ba13d54@prospex.nl>",
+    "tijd": "11:12",
+    "klant": "Thorlux",
+    "profiel": "Bram Dieltjens",
+    "nummer": "2628",
+    "status": "telt",
+    "onderwerp": "8aec843eb6a2",
+    "proj": "939141de"
+   },
+   {
+    "id": "<8b5c08b9-392b-405b-888b-eba8e56efc87@prospex.nl>",
+    "tijd": "12:01",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1517",
+    "status": "telt",
+    "onderwerp": "fd365abb1380",
+    "proj": "c5ac373f"
+   },
+   {
+    "id": "<1b40d0a6-eb24-4bc5-b734-23b72f59063d@prospex.nl>",
+    "tijd": "12:23",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1518",
+    "status": "telt",
+    "onderwerp": "e977b2a239b7",
+    "proj": "c5ac373f"
+   },
+   {
+    "id": "<0fdb98a6-92b4-45d4-8a45-bf7b3515e571@prospex.nl>",
+    "tijd": "13:38",
+    "klant": "Prospex",
+    "profiel": "Roy",
+    "nummer": "2491",
+    "status": "telt",
+    "onderwerp": "35c6df66d20a",
+    "proj": "168ee64b"
+   },
+   {
+    "id": "<cec91fed-ecfa-4abf-885f-52ecb56b63d5@prospex.nl>",
+    "tijd": "14:17",
+    "klant": "Prospex",
+    "profiel": "Roy",
+    "nummer": "2495",
+    "status": "telt",
+    "onderwerp": "da904e7f9d0f",
+    "proj": "168ee64b"
+   }
   ]
  },
- "laatsteRun": "2026-12-03T12:50"
+ "laatsteRun": "2026-12-04T08:26"
 }
