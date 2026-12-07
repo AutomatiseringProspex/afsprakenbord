@@ -13492,7 +13492,19 @@
     "onderwerp": "8f144c508649",
     "proj": "6dc19264"
    }
+  ],
+  "2026-12-07": [
+   {
+    "id": "<ef7243ce-d17f-41f8-b320-c74ab0ed38e4@prospex.nl>",
+    "tijd": "11:01",
+    "klant": "Lyreco",
+    "profiel": "Agenda Lyreco",
+    "nummer": "1052",
+    "status": "telt",
+    "onderwerp": "807d5b4f7e03",
+    "proj": "0fc162c5"
+   }
   ]
  },
- "laatsteRun": "2026-12-04T17:17"
+ "laatsteRun": "2026-12-08T00:23"
 }
