@@ -13514,7 +13514,29 @@
     "onderwerp": "bc2b893d3574",
     "proj": "1bb2031f"
    }
+  ],
+  "2026-12-08": [
+   {
+    "id": "<740513ff-88f3-4a9b-9a5d-d7439a84a3f6@prospex.nl>",
+    "tijd": "11:25",
+    "klant": "RBBLS",
+    "profiel": "Sjoerd Verbeek",
+    "nummer": "401",
+    "status": "telt",
+    "onderwerp": "59b517646f0c",
+    "proj": "6b54c09e"
+   },
+   {
+    "id": "<21e7db36-11c2-4ed1-8ddf-17245cfc0775@prospex.nl>",
+    "tijd": "12:06",
+    "klant": "Riff",
+    "profiel": "Tobias Walraven",
+    "nummer": "1675",
+    "status": "telt",
+    "onderwerp": "ae77301285b0",
+    "proj": "c9a9c043"
+   }
   ]
  },
- "laatsteRun": "2026-12-08T09:24"
+ "laatsteRun": "2026-12-08T21:41"
 }
