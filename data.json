@@ -13517,6 +13517,16 @@
   ],
   "2026-12-08": [
    {
+    "id": "<d2c55e7f-6dd7-4e99-882c-644b62e362f4@prospex.nl>",
+    "tijd": "09:21",
+    "klant": "Rietveld",
+    "profiel": "Ivo Vlot",
+    "nummer": "368",
+    "status": "telt",
+    "onderwerp": "5e3d049c0935",
+    "proj": "2a2f3f0f"
+   },
+   {
     "id": "<740513ff-88f3-4a9b-9a5d-d7439a84a3f6@prospex.nl>",
     "tijd": "11:25",
     "klant": "RBBLS",
@@ -13535,8 +13545,90 @@
     "status": "telt",
     "onderwerp": "ae77301285b0",
     "proj": "c9a9c043"
+   },
+   {
+    "id": "<66c20ed3-7a0a-4d96-b6d4-df4fe1ad75a2@prospex.nl>",
+    "tijd": "15:38",
+    "klant": "Prostrive",
+    "profiel": "Sven Hurks",
+    "nummer": "1808",
+    "status": "telt",
+    "onderwerp": "d94768523b7e",
+    "proj": "1be8c0fa"
+   },
+   {
+    "id": "<81511c31-951c-4953-9ffe-1cd81051d5fe@prospex.nl>",
+    "tijd": "15:52",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1519",
+    "status": "telt",
+    "onderwerp": "fdd9d4d8934f",
+    "proj": "c5ac373f"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "id": "<63bb45fd-b3e8-4aab-87e9-89de2e339bd9@prospex.nl>",
+    "tijd": "09:30",
+    "klant": "MAD-Quality",
+    "profiel": "Ruud",
+    "nummer": "636",
+    "status": "telt",
+    "onderwerp": "706e40ab1829",
+    "proj": "eae72aa9"
+   },
+   {
+    "id": "<2e8773dc-3c9f-4088-9f19-945ff4d90c63@prospex.nl>",
+    "tijd": "09:59",
+    "klant": "Novar",
+    "profiel": "Heiko Tit",
+    "nummer": "802",
+    "status": "telt",
+    "onderwerp": "8e75f153426c",
+    "proj": "adb8c5cf"
+   },
+   {
+    "id": "<16834e67-5295-48b0-8851-0953f07eddfc@prospex.nl>",
+    "tijd": "12:41",
+    "klant": "Lecot",
+    "profiel": "Lecot",
+    "nummer": "17",
+    "status": "telt",
+    "onderwerp": "12705e37b1ad",
+    "proj": "207ab4a4"
+   },
+   {
+    "id": "<2659c98b-95be-4f3c-b626-f4fc054d842a@prospex.nl>",
+    "tijd": "12:57",
+    "klant": "Lecot",
+    "profiel": "Lecot",
+    "nummer": "18",
+    "status": "telt",
+    "onderwerp": "d627846abc0c",
+    "proj": "207ab4a4"
+   },
+   {
+    "id": "<d19d2e16-321d-42a9-bb35-6caebf5bf2e9@prospex.nl>",
+    "tijd": "13:58",
+    "klant": "Mfactor",
+    "profiel": "Jeff Kooijman",
+    "nummer": "1479",
+    "status": "telt",
+    "onderwerp": "b73c576843e6",
+    "proj": "c7517604"
+   },
+   {
+    "id": "<f3e14b2a-fdc3-4b23-abe1-1f325d7b9b4c@prospex.nl>",
+    "tijd": "15:19",
+    "klant": "Rietveld",
+    "profiel": "Ivo Vlot",
+    "nummer": "17",
+    "status": "telt",
+    "onderwerp": "6edd920f51ea",
+    "proj": "8f3e1671"
    }
   ]
  },
- "laatsteRun": "2026-12-08T21:41"
+ "laatsteRun": "2026-12-09T19:52"
 }
