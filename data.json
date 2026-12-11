@@ -13739,8 +13739,70 @@
     "status": "telt",
     "onderwerp": "e34f469b02c9",
     "proj": "168ee64b"
+   },
+   {
+    "id": "<ffee6180-c1a2-4b93-b225-79353672e86e@prospex.nl>",
+    "tijd": "15:35",
+    "klant": "OnItNow",
+    "profiel": "Gianna Verreck",
+    "nummer": "274",
+    "status": "telt",
+    "onderwerp": "8c89adcc91e1",
+    "proj": "e1b435cc"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "id": "<4b78a7ab-9dfb-436a-9daf-ef1b8db013e7@prospex.nl>",
+    "tijd": "09:01",
+    "klant": "Thorlux",
+    "profiel": "Bram Dieltjens",
+    "nummer": "1842",
+    "status": "telt",
+    "onderwerp": "aa64bbbbedb3",
+    "proj": "939141de"
+   },
+   {
+    "id": "<f407ce11-b556-4722-82d1-cd33ff361658@prospex.nl>",
+    "tijd": "09:52",
+    "klant": "RBBLS",
+    "profiel": "Sjoerd Verbeek",
+    "nummer": "527",
+    "status": "telt",
+    "onderwerp": "37eb22691b6e",
+    "proj": "6b54c09e"
+   },
+   {
+    "id": "<7cfb04fd-2f22-4ee2-98a4-d35c48fd7a4f@prospex.nl>",
+    "tijd": "11:05",
+    "klant": "Personeelsadviseur",
+    "profiel": "Gracita Linger",
+    "nummer": "974",
+    "status": "telt",
+    "onderwerp": "82fba9a71a43",
+    "proj": "0e0f05ac"
+   },
+   {
+    "id": "<aa822cb3-8a5c-4af6-8132-9bbab0b583ed@prospex.nl>",
+    "tijd": "12:25",
+    "klant": "Hovingh",
+    "profiel": "Wilfred",
+    "nummer": "401",
+    "status": "telt",
+    "onderwerp": "cfe7472ebb0e",
+    "proj": "360bcb44"
+   },
+   {
+    "id": "<488793b1-89e8-4bfe-b4f8-81c88d4fc5c2@prospex.nl>",
+    "tijd": "14:41",
+    "klant": "Lecot",
+    "profiel": "Lecot",
+    "nummer": "29",
+    "status": "telt",
+    "onderwerp": "a199bc15f4b7",
+    "proj": "207ab4a4"
    }
   ]
  },
- "laatsteRun": "2026-12-11T02:22"
+ "laatsteRun": "2026-12-11T17:41"
 }
