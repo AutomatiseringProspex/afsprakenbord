@@ -13627,8 +13627,120 @@
     "status": "telt",
     "onderwerp": "6edd920f51ea",
     "proj": "8f3e1671"
+   },
+   {
+    "id": "<1367ffcd-7ac5-4e89-8181-d55be0762d07@prospex.nl>",
+    "tijd": "20:22",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1520",
+    "status": "telt",
+    "onderwerp": "6c9e9b0997bc",
+    "proj": "c5ac373f"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "id": "<a2a673cc-d42f-4c72-8e46-b73dded3a673@prospex.nl>",
+    "tijd": "08:50",
+    "klant": "Touch",
+    "profiel": "Rick van Hoorn",
+    "nummer": "2494",
+    "status": "telt",
+    "onderwerp": "aecf2243db7f",
+    "proj": "b2053b52"
+   },
+   {
+    "id": "<89039fd8-e0e5-4a40-a342-da1aed370dae@prospex.nl>",
+    "tijd": "10:50",
+    "klant": "Prostrive",
+    "profiel": "Sven Hurks",
+    "nummer": "1479",
+    "status": "telt",
+    "onderwerp": "5bef29811d6a",
+    "proj": "405338d2"
+   },
+   {
+    "id": "<c818eba2-3361-4614-9c74-b5679965ce00@prospex.nl>",
+    "tijd": "11:45",
+    "klant": "Prospex",
+    "profiel": "Pim Drupsteen",
+    "nummer": "1549",
+    "status": "telt",
+    "onderwerp": "8209af4e5a2b",
+    "proj": "728f83a8"
+   },
+   {
+    "id": "<b518118a-48a2-43b3-b32a-1771aec91129@prospex.nl>",
+    "tijd": "12:00",
+    "klant": "Prospex",
+    "profiel": "Roy Moehring",
+    "nummer": "1525",
+    "status": "telt",
+    "onderwerp": "181265db7158",
+    "proj": "fa8ba73f"
+   },
+   {
+    "id": "<1dc9847d-ae19-45db-9c69-e1dcc7350884@prospex.nl>",
+    "tijd": "12:12",
+    "klant": "Prospex",
+    "profiel": "Roy Moehring",
+    "nummer": "1527",
+    "status": "telt",
+    "onderwerp": "7ea7a3729d2c",
+    "proj": "fa8ba73f"
+   },
+   {
+    "id": "<56cd272c-16bb-49d0-bb79-633acbb132f7@prospex.nl>",
+    "tijd": "13:04",
+    "klant": "Verdi",
+    "profiel": "Nathalie de Jager",
+    "nummer": "1412",
+    "status": "telt",
+    "onderwerp": "ec1323aa960c",
+    "proj": "8c0770c7"
+   },
+   {
+    "id": "<fa1bdc4f-56a3-4bf9-8704-5877581b09e0@prospex.nl>",
+    "tijd": "13:25",
+    "klant": "Prospex",
+    "profiel": "Roy",
+    "nummer": "2512",
+    "status": "telt",
+    "onderwerp": "68566c6d8f60",
+    "proj": "168ee64b"
+   },
+   {
+    "id": "<20506577-a8c8-4b99-b4ff-83c9d4f2610d@prospex.nl>",
+    "tijd": "13:38",
+    "klant": "Prospex",
+    "profiel": "Roy Moehring",
+    "nummer": "1532",
+    "status": "telt",
+    "onderwerp": "893779d9d8e8",
+    "proj": "fa8ba73f"
+   },
+   {
+    "id": "<1baceddd-1fb4-4d47-9827-301dcb976b3d@prospex.nl>",
+    "tijd": "13:46",
+    "klant": "Prospex",
+    "profiel": "Roy Moehring",
+    "nummer": "1533",
+    "status": "telt",
+    "onderwerp": "decbed7670bd",
+    "proj": "fa8ba73f"
+   },
+   {
+    "id": "<ebdc77b5-fee2-41c5-a979-37af3653a8fd@prospex.nl>",
+    "tijd": "13:46",
+    "klant": "Prospex",
+    "profiel": "Roy",
+    "nummer": "2514",
+    "status": "telt",
+    "onderwerp": "e34f469b02c9",
+    "proj": "168ee64b"
    }
   ]
  },
- "laatsteRun": "2026-12-09T19:52"
+ "laatsteRun": "2026-12-11T02:22"
 }
