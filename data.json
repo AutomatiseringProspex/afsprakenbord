@@ -13802,7 +13802,59 @@
     "onderwerp": "a199bc15f4b7",
     "proj": "207ab4a4"
    }
+  ],
+  "2026-12-14": [
+   {
+    "id": "<b2b2d728-200e-4cad-af28-e14ab0ad8452@prospex.nl>",
+    "tijd": "10:09",
+    "klant": "Prostrive",
+    "profiel": "Sven Hurks",
+    "nummer": "1430",
+    "status": "telt",
+    "onderwerp": "82a7cd846598",
+    "proj": "405338d2"
+   },
+   {
+    "id": "<8d5b31bb-26ff-4fe4-9eae-2eca3931d5aa@prospex.nl>",
+    "tijd": "12:32",
+    "klant": "Verdi",
+    "profiel": "Pascal Broertjes",
+    "nummer": "1473",
+    "status": "telt",
+    "onderwerp": "17feb2442c13",
+    "proj": "c3d4e7c4"
+   },
+   {
+    "id": "<c92d6546-235b-48ee-b4de-9c1559828c70@prospex.nl>",
+    "tijd": "14:01",
+    "klant": "Lyreco",
+    "profiel": "Hamza Bouharrou",
+    "nummer": "240",
+    "status": "telt",
+    "onderwerp": "48079d21b0d0",
+    "proj": "2a99646d"
+   },
+   {
+    "id": "<2663a7b8-e3ba-4b0c-8881-983c5dd55acb@prospex.nl>",
+    "tijd": "14:23",
+    "klant": "Solite",
+    "profiel": "Ryan Addis",
+    "nummer": "529",
+    "status": "telt",
+    "onderwerp": "b78e47587192",
+    "proj": "3f20e319"
+   },
+   {
+    "id": "<e19115fa-5bba-4313-bea4-41ad4dfaf86f@prospex.nl>",
+    "tijd": "14:43",
+    "klant": "Prostrive",
+    "profiel": "Boris Winter",
+    "nummer": "777",
+    "status": "telt",
+    "onderwerp": "8ac11c375b52",
+    "proj": "de6d05a9"
+   }
   ]
  },
- "laatsteRun": "2026-12-11T17:41"
+ "laatsteRun": "2026-12-14T22:37"
 }
