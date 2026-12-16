@@ -13886,7 +13886,39 @@
     "onderwerp": "53431bc3819f",
     "proj": "1bb2031f"
    }
+  ],
+  "2026-12-16": [
+   {
+    "id": "<51362ed9-292c-42e5-b6ce-8379b243fd14@prospex.nl>",
+    "tijd": "09:44",
+    "klant": "Lecot",
+    "profiel": "Lecot",
+    "nummer": "35",
+    "status": "telt",
+    "onderwerp": "7e785dd4b1c2",
+    "proj": "207ab4a4"
+   },
+   {
+    "id": "<a92cae37-8342-43ea-a320-e7885378cc91@prospex.nl>",
+    "tijd": "13:43",
+    "klant": "Mfactor",
+    "profiel": "Jeff Kooijman",
+    "nummer": "1484",
+    "status": "telt",
+    "onderwerp": "bf1195e61780",
+    "proj": "c7517604"
+   },
+   {
+    "id": "<0dc1e6f3-31b9-4f91-a63c-e9b837b29149@prospex.nl>",
+    "tijd": "14:45",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1524",
+    "status": "telt",
+    "onderwerp": "0446dde0fdba",
+    "proj": "929c405a"
+   }
   ]
  },
- "laatsteRun": "2026-12-16T08:29"
+ "laatsteRun": "2026-12-16T19:16"
 }
