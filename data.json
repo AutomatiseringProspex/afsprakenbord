@@ -13854,7 +13854,39 @@
     "onderwerp": "8ac11c375b52",
     "proj": "de6d05a9"
    }
+  ],
+  "2026-12-15": [
+   {
+    "id": "<68a634c5-c6a3-412d-93b4-eddde7de06a6@prospex.nl>",
+    "tijd": "09:33",
+    "klant": "Axelio",
+    "profiel": "Eric Vredeveldt",
+    "nummer": "439",
+    "status": "telt",
+    "onderwerp": "22cb5999cdd9",
+    "proj": "41b41e2a"
+   },
+   {
+    "id": "<483ae2e3-e844-411d-9247-6e2780e27d38@prospex.nl>",
+    "tijd": "10:16",
+    "klant": "Asito",
+    "profiel": "Kelly Arends",
+    "nummer": "11",
+    "status": "telt",
+    "onderwerp": "6dcb72342b0b",
+    "proj": "7e547196"
+   },
+   {
+    "id": "<d2342859-fac9-42ed-8d33-0a6497759a63@prospex.nl>",
+    "tijd": "14:25",
+    "klant": "Vaneigens",
+    "profiel": "Thijs Nijkrake",
+    "nummer": "843",
+    "status": "telt",
+    "onderwerp": "53431bc3819f",
+    "proj": "1bb2031f"
+   }
   ]
  },
- "laatsteRun": "2026-12-14T22:37"
+ "laatsteRun": "2026-12-16T08:29"
 }
