@@ -13970,7 +13970,59 @@
     "onderwerp": "7d48de6d529a",
     "proj": "c5ac373f"
    }
+  ],
+  "2026-12-18": [
+   {
+    "id": "<d5acf7c0-79b0-4daa-a035-e567663dfea9@prospex.nl>",
+    "tijd": "09:27",
+    "klant": "Rietveld",
+    "profiel": "Ivo Vlot",
+    "nummer": "64",
+    "status": "telt",
+    "onderwerp": "f34e7f74e530",
+    "proj": "8f3e1671"
+   },
+   {
+    "id": "<3746966c-44a0-4e6c-91c5-93b1aa676b57@prospex.nl>",
+    "tijd": "10:15",
+    "klant": "Hovingh",
+    "profiel": "Wilfred de Roos",
+    "nummer": "30588",
+    "status": "telt",
+    "onderwerp": "b349e0f4c1d0",
+    "proj": "4d6b890d"
+   },
+   {
+    "id": "<d20199e5-1ff5-4991-872c-3772145e5887@prospex.nl>",
+    "tijd": "12:16",
+    "klant": "Lecot",
+    "profiel": "Lecot",
+    "nummer": "57",
+    "status": "telt",
+    "onderwerp": "9e41a5f7c713",
+    "proj": "207ab4a4"
+   },
+   {
+    "id": "<96b114d2-fbc0-445b-8ad7-b1e4e4a0d875@prospex.nl>",
+    "tijd": "13:22",
+    "klant": "Thorlux",
+    "profiel": "Bram Dieltjens",
+    "nummer": "2532",
+    "status": "telt",
+    "onderwerp": "151c5d68379b",
+    "proj": "939141de"
+   },
+   {
+    "id": "<02927d2a-6849-4eb9-9826-00c92fc9aba2@prospex.nl>",
+    "tijd": "13:46",
+    "klant": "Lyreco",
+    "profiel": "Arjan Maessen",
+    "nummer": "1066",
+    "status": "telt",
+    "onderwerp": "a43f2d9c8e08",
+    "proj": "76f3bb3f"
+   }
   ]
  },
- "laatsteRun": "2026-12-17T19:24"
+ "laatsteRun": "2026-12-18T14:51"
 }
