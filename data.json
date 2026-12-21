@@ -14022,7 +14022,39 @@
     "onderwerp": "a43f2d9c8e08",
     "proj": "76f3bb3f"
    }
+  ],
+  "2026-12-21": [
+   {
+    "id": "<44e3d9ca-b51b-4516-9a69-9c59c565e5c5@prospex.nl>",
+    "tijd": "09:26",
+    "klant": "Axians",
+    "profiel": "Martin van Zanten",
+    "nummer": "80",
+    "status": "telt",
+    "onderwerp": "cbf749985192",
+    "proj": "6dc19264"
+   },
+   {
+    "id": "<0264f540-6566-49d4-9803-d6a4f470bfcd@prospex.nl>",
+    "tijd": "09:52",
+    "klant": "Verdi",
+    "profiel": "Nathalie de Jager",
+    "nummer": "1386",
+    "status": "telt",
+    "onderwerp": "7b4047f1c0bc",
+    "proj": "8c0770c7"
+   },
+   {
+    "id": "<00270ecf-75e2-489c-98a2-18f5bc2d9834@prospex.nl>",
+    "tijd": "11:51",
+    "klant": "Rietveld",
+    "profiel": "Ivo Vlot",
+    "nummer": "100",
+    "status": "telt",
+    "onderwerp": "3e8df797c602",
+    "proj": "8f3e1671"
+   }
   ]
  },
- "laatsteRun": "2026-12-18T14:51"
+ "laatsteRun": "2026-12-21T23:45"
 }
