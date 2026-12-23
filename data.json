@@ -14054,7 +14054,19 @@
     "onderwerp": "3e8df797c602",
     "proj": "8f3e1671"
    }
+  ],
+  "2026-12-22": [
+   {
+    "id": "<259cd9c2-b64e-4f09-b732-e384e2c97a01@prospex.nl>",
+    "tijd": "10:01",
+    "klant": "Novar",
+    "profiel": "Heiko Tit",
+    "nummer": "912",
+    "status": "telt",
+    "onderwerp": "0f618eb68242",
+    "proj": "adb8c5cf"
+   }
   ]
  },
- "laatsteRun": "2026-12-21T23:45"
+ "laatsteRun": "2026-12-23T17:41"
 }
