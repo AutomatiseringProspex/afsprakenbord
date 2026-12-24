@@ -14057,6 +14057,16 @@
   ],
   "2026-12-22": [
    {
+    "id": "<b024531e-188e-4f8e-b941-e46ba306a1b7@prospex.nl>",
+    "tijd": "09:09",
+    "klant": "Overse",
+    "profiel": "Toine Lambalk",
+    "nummer": "464",
+    "status": "telt",
+    "onderwerp": "3e74617e8be8",
+    "proj": "3f9e4dab"
+   },
+   {
     "id": "<259cd9c2-b64e-4f09-b732-e384e2c97a01@prospex.nl>",
     "tijd": "10:01",
     "klant": "Novar",
@@ -14065,8 +14075,70 @@
     "status": "telt",
     "onderwerp": "0f618eb68242",
     "proj": "adb8c5cf"
+   },
+   {
+    "id": "<342b098d-3fad-4389-800f-76b7d7b72de2@prospex.nl>",
+    "tijd": "11:07",
+    "klant": "RBBLS",
+    "profiel": "Sjoerd Verbeek",
+    "nummer": "658",
+    "status": "telt",
+    "onderwerp": "69b9cd1c6ec3",
+    "proj": "75ea2477"
+   },
+   {
+    "id": "<6b9fbbf3-5069-4c75-a843-0d4cf1db94d0@prospex.nl>",
+    "tijd": "16:32",
+    "klant": "Marcus",
+    "profiel": "Maxim Spek",
+    "nummer": "1528",
+    "status": "telt",
+    "onderwerp": "0d1623102c3a",
+    "proj": "c5ac373f"
+   }
+  ],
+  "2026-12-23": [
+   {
+    "id": "<e32de167-1695-4e81-8701-a456703d3d59@prospex.nl>",
+    "tijd": "09:51",
+    "klant": "Thorlux",
+    "profiel": "Bram Dieltjens",
+    "nummer": "2428",
+    "status": "telt",
+    "onderwerp": "57e1fbcd96cd",
+    "proj": "939141de"
+   },
+   {
+    "id": "<91ed2c2d-4f4a-481b-85f9-73becbf4e60f@prospex.nl>",
+    "tijd": "10:06",
+    "klant": "Asito",
+    "profiel": "Kelly Arends",
+    "nummer": "181",
+    "status": "telt",
+    "onderwerp": "2b567958c81e",
+    "proj": "f69343b4"
+   },
+   {
+    "id": "<84227071-ac9d-42ca-bb68-a3877f509bf5@prospex.nl>",
+    "tijd": "10:12",
+    "klant": "Prospex",
+    "profiel": "Pim",
+    "nummer": "2902",
+    "status": "telt",
+    "onderwerp": "7d490f4d9487",
+    "proj": "14b76272"
+   },
+   {
+    "id": "<9a7cb606-1202-424a-9367-8935b4e0f0ba@prospex.nl>",
+    "tijd": "11:54",
+    "klant": "Lyreco",
+    "profiel": "Hamza Bouharrou",
+    "nummer": "1094",
+    "status": "telt",
+    "onderwerp": "33d1019d4ec4",
+    "proj": "2a99646d"
    }
   ]
  },
- "laatsteRun": "2026-12-23T17:41"
+ "laatsteRun": "2026-12-24T16:39"
 }
